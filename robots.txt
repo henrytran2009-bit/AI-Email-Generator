@@ -1,0 +1,5 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://aiemailgenerator.net/sitemap.xml
+# ads.txt reference
